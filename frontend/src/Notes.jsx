@@ -80,6 +80,7 @@ export default function Notes({ token, logout }) {
       <div className="max-w-2xl mx-auto space-y-4">
         <div className="flex justify-between items-center">
           <h2 className="text-2xl font-bold">My Notes</h2>
+         <img src="/note.png" alt="संक्षेपिका" className="w-8 h-8 rounded-lg bg-white p-1 shadow-sm" />
           <button onClick={logout} className={`${btn} bg-red-600 text-white hover:bg-red-700`}>
             Logout
           </button>
